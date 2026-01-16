@@ -9,4 +9,4 @@ def get_leads(API_URL, headers):
 
 def write_json(leads):
     with open("data/leads.json", "w", encoding="utf-8") as f:
-      json.dump(leads, f, ensure_ascii=False, indent=2)
+      json.dump(leads, f, ensure_ascii=False, indent=2) 
