@@ -1,6 +1,5 @@
 from config import MermaidConfig
 import fetch_leads
-import sheets
 import sys
 
 def run_integration():

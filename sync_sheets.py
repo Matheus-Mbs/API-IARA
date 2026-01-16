@@ -1,7 +1,5 @@
 import json
-import pandas as pd
 import sheets
-from config import MermaidConfig, SheetsConfig
 
 def sync():
     try:

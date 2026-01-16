@@ -13,7 +13,7 @@
 
 * ![Python](https://img.shields.io/badge/Python-3.x-blue?style=flat&logo=python)
 * ![PHP](https://img.shields.io/badge/PHP-8.x-purple?style=flat&logo=php)
-* **Google Sheets API** (via `gspread` ou `google-api-python-client`)
+* **Google Sheets API** (via `gspread`)
 * **Requests** (para requisições HTTP)
 * **Pandas** (para manipulação de dados)
 
